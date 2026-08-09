@@ -10,7 +10,7 @@
 *{box-sizing:border-box} body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);background:var(--paper);line-height:1.65}
 a{color:inherit}.wrap{max-width:1080px;margin:auto;padding:0 24px}
 nav{display:flex;justify-content:space-between;align-items:center;padding:22px 0;border-bottom:1px solid var(--line)}
-.logo{font-weight:800;letter-spacing:.08em}.navlinks{display:flex;gap:24px;font-size:14px}.navlinks a{text-decoration:none}
+.logo{font-weight:800;letter-spacing:.08em}.navlinks{display:flex;gap:22px;font-size:14px}.navlinks a{text-decoration:none}
 .hero{padding:90px 0 75px;display:grid;grid-template-columns:1.4fr .8fr;gap:55px;align-items:center}
 .kicker{color:var(--accent);font-weight:700;letter-spacing:.12em;font-size:13px;text-transform:uppercase}
 h1{font-size:58px;line-height:1.05;margin:12px 0 20px;letter-spacing:-.04em}
@@ -29,7 +29,9 @@ section{padding:75px 0;border-top:1px solid var(--line)}
 .project:first-of-type{border-top:0}.num{font-size:14px;color:var(--accent);font-weight:800}
 ul{padding-left:20px}.muted{color:var(--muted)}
 .blog-card h3{margin-top:0}.tag{display:inline-block;background:var(--accent2);color:var(--accent);padding:4px 9px;border-radius:30px;font-size:12px;font-weight:700}
-.contact{display:grid;grid-template-columns:1fr 1fr;gap:30px}.contact-box{background:var(--accent);color:white;border-radius:16px;padding:32px}
+.article{background:#fff;border:1px solid var(--line);padding:30px;border-radius:14px;margin-top:20px}
+.article p{color:var(--muted)}.contact{display:grid;grid-template-columns:1fr 1fr;gap:30px}.contact-box{background:var(--accent);color:white;border-radius:16px;padding:32px}
+.contact-box a{color:white}.cvbox{background:var(--accent2);padding:30px;border-radius:14px;margin-top:25px}
 footer{padding:30px 0;color:var(--muted);font-size:13px}
 @media(max-width:800px){.hero,.contact,.project{grid-template-columns:1fr}h1{font-size:44px}.grid{grid-template-columns:1fr}.navlinks{display:none}}
 </style>
@@ -52,7 +54,8 @@ footer{padding:30px 0;color:var(--muted);font-size:13px}
 <p class="lead">I am a research and development professional with experience in data, monitoring and evaluation, climate-smart agriculture, livelihoods, stakeholder engagement and community-based programmes.</p>
 <div class="buttons">
 <a class="btn primary" href="#projects">View My Work</a>
-<a class="btn secondary" href="#contact">Get In Touch</a>
+<a class="btn secondary" href="Margaret_Thomas_CV.docx">Download My CV</a>
+<a class="btn secondary" href="https://www.linkedin.com/in/margaret-thomas-acihrm-cpm-pgd-hrm-pgdm-314a46202/" target="_blank" rel="noopener">LinkedIn</a>
 </div>
 </div>
 <div class="hero-card">
@@ -66,21 +69,20 @@ footer{padding:30px 0;color:var(--muted);font-size:13px}
 <div class="kicker">01 / About</div><h2>Research grounded in real communities.</h2>
 <p class="lead">My professional experience sits across development programming, agriculture, data, finance and community engagement. I have supported Mastercard Foundation-funded programmes, supervised field teams, coordinated stakeholders, monitored implementation and worked with data to improve programme decisions.</p>
 <p>I am particularly interested in how climate and socioeconomic pressures affect livelihoods, women, young people and access to opportunity. I bring a practical field perspective to research, with an emphasis on accurate data, clear evidence and useful recommendations.</p>
+<div class="cvbox"><strong>Looking for my full professional background?</strong><br>Download my current CV or connect with me on LinkedIn.
+<div class="buttons"><a class="btn primary" href="Margaret_Thomas_CV.docx">Download CV</a><a class="btn secondary" href="https://www.linkedin.com/in/margaret-thomas-acihrm-cpm-pgd-hrm-pgdm-314a46202/" target="_blank" rel="noopener">View LinkedIn</a></div></div>
 </div></section>
 
 <section id="projects"><div class="wrap">
 <div class="kicker">02 / Selected Projects</div><h2>Experience that connects fieldwork, data and development.</h2>
-
 <div class="project"><div class="num">01 — ISSAM</div><div>
 <h3>ISSAM Project — TracTrac Mechanization Services</h3><p class="muted">State Operations Manager | Mastercard Foundation-funded | December 2024–Present</p>
 <ul><li>Lead state-wide implementation, planning, monitoring and field coordination.</li><li>Supervise data collection, reporting and analysis for programme decision-making.</li><li>Coordinate government, community and programme stakeholders.</li><li>Support monitoring, evaluation, problem-solving and data-driven process improvement.</li></ul>
 </div></div>
-
 <div class="project"><div class="num">02 — WOFAN ICON2</div><div>
 <h3>WOFAN ICON2 — Agriculture & Climate Resilience</h3><p class="muted">Agriculture Extension Services Officer / Super Trainer | Mastercard Foundation-funded | December 2022–November 2024</p>
 <ul><li>Supervised and mentored 17 Extension Officers.</li><li>Supported registration of more than 8,000 producers and processors.</li><li>Facilitated formalisation of 30 women farmers into a registered cooperative.</li><li>Collaborated with stakeholders on climate-smart agricultural solutions for smallholder resilience.</li></ul>
 </div></div>
-
 <div class="project"><div class="num">03 — BABBANGONA</div><div>
 <h3>Farmer Coaching & Land Lease Project</h3><p class="muted">Process Control Supervisor / Farmers Coach / Land Lease Supervisor | July 2020–December 2022</p>
 <ul><li>Led 20+ field officers and conducted data-driven assessments and market surveys.</li><li>Delivered Good Agronomic Practices training and farmer coaching.</li><li>Pioneered a land lease project securing and managing 200+ hectares.</li><li>Supervised 23 field officers and built relationships with landowners, community leaders and farmers.</li></ul>
@@ -105,24 +107,50 @@ footer{padding:30px 0;color:var(--muted);font-size:13px}
 </div>
 </div></section>
 
-<section id="blog"><div class="wrap">
-<div class="kicker">05 / Blog & Insights</div><h2>Ideas from the field.</h2>
-<p class="lead">A space for reflections, evidence summaries and practical perspectives on climate resilience, development, gender, livelihoods and data.</p>
-<div class="grid">
-<div class="card blog-card"><span class="tag">CLIMATE</span><h3>Why Climate-Smart Agriculture Matters for Rural Livelihoods</h3><p>A practical reflection on resilience, agricultural productivity and community-level adaptation.</p></div>
-<div class="card blog-card"><span class="tag">GENDER</span><h3>Why Women’s Participation Matters in Agricultural Cooperatives</h3><p>What community-level experience can teach us about inclusion and economic opportunity.</p></div>
-<div class="card blog-card"><span class="tag">DATA</span><h3>From Field Data to Better Programme Decisions</h3><p>Why data quality, validation and interpretation matter beyond simply collecting numbers.</p></div>
+<section><div class="wrap">
+<div class="kicker">05 / Research Interest</div><h2>Climate × SRHR</h2>
+<p class="lead">I am interested in research exploring how climate and socioeconomic vulnerability can shape health, agency, livelihoods and access to opportunity, particularly for young people and women.</p>
+<div class="article">
+<h3>Why this intersection matters to my work</h3>
+<p>My experience in agricultural livelihoods and community development has shown me that climate-related pressures do not affect communities in isolation. Changes in productivity, income, food systems and household resilience can influence wider social outcomes and the choices available to people.</p>
+<p>I am interested in strengthening my research understanding of these intersections and contributing to evidence that can support more inclusive, youth-responsive and resilient programmes.</p>
+<p><strong>Note:</strong> This is a research interest area; I do not present myself as an SRHR specialist.</p>
 </div>
 </div></section>
 
+<section id="blog"><div class="wrap">
+<div class="kicker">06 / Blog & Insights</div><h2>Ideas from the field.</h2>
+
+<article class="article">
+<span class="tag">CLIMATE</span><h3>Why Climate-Smart Agriculture Matters for Rural Livelihoods</h3>
+<p>Climate change is increasingly a livelihood issue for smallholder farming communities. When rainfall patterns, temperatures and production conditions change, farmers may face lower yields, higher costs and greater uncertainty.</p>
+<p>Climate-smart agriculture offers a practical pathway by combining productivity, adaptation and resilience. In my field experience, the value of these approaches is strongest when farmers receive not only technical information but also training, market linkages, access to services and continuous support.</p>
+<p>Research and programme design therefore need to look beyond whether a technology was introduced. They should ask whether farmers adopted it, whether it reduced vulnerability, and whether the change improved livelihood outcomes over time.</p>
+</article>
+
+<article class="article">
+<span class="tag">GENDER</span><h3>Why Women’s Participation Matters in Agricultural Cooperatives</h3>
+<p>Women’s participation in agricultural organisations is not simply a question of representation. It can influence access to information, finance, markets, networks and collective decision-making.</p>
+<p>My experience facilitating women’s participation in cooperative structures reinforced the importance of designing programmes around the realities of participants. Inclusion requires more than inviting people into a programme; it requires creating conditions in which their participation can translate into meaningful opportunity.</p>
+<p>Good research should therefore examine both participation and outcomes: who is included, what resources they can access, what decisions they influence, and what changes in their livelihoods follow.</p>
+</article>
+
+<article class="article">
+<span class="tag">DATA</span><h3>From Field Data to Better Programme Decisions</h3>
+<p>Collecting data is only the first step in evidence-based programming. The real value comes from ensuring that information is accurate, complete, interpretable and connected to a decision.</p>
+<p>Field programmes often generate large volumes of information. Data validation, clear documentation, consistent definitions and timely analysis help teams distinguish between implementation challenges and genuine changes in outcomes.</p>
+<p>For me, good programme data should answer a practical question: what does this evidence tell us, and what should we do differently because of it?</p>
+</article>
+</div></section>
+
 <section id="contact"><div class="wrap contact">
-<div><div class="kicker">06 / Contact</div><h2>Let’s connect.</h2><p class="lead">I am open to research, development, data, monitoring and evaluation, climate resilience and community-development opportunities.</p></div>
+<div><div class="kicker">07 / Contact</div><h2>Let’s connect.</h2><p class="lead">I am open to research, development, data, monitoring and evaluation, climate resilience and community-development opportunities.</p></div>
 <div class="contact-box">
 <h3>Margaret Thomas</h3>
 <p>Email: <a href="mailto:margarethomass@gmail.com">margarethomass@gmail.com</a></p>
 <p>Phone: +2349036350523</p>
 <p>Keffi, Nigeria, Nassarawa State</p>
-<p><a href="#">LinkedIn — add your profile URL</a></p>
+<p><a href="https://www.linkedin.com/in/margaret-thomas-acihrm-cpm-pgd-hrm-pgdm-314a46202/" target="_blank" rel="noopener">View my LinkedIn profile →</a></p>
 </div>
 </div></section>
 </main>
